@@ -425,6 +425,10 @@ async function formatScheduleImportedPronouns(): Promise<void> {
         // Even though the function is named "Srcom", this should also work
         // fine with those from Oengus imports as well.
         teams[x].players[y].pronouns = formatSrcomPronouns(player.pronouns);
+
+        if (player.country && player.country.includes('-')) {
+          teams[x].players[y].country = player.country.replace('-', '/');
+        }
       });
     });
     await sc.sendMessage('modifyRun', {
