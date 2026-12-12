@@ -126,7 +126,7 @@
     "vuetify": "^3.8.1"
   },
   "nodecg": {
-    "compatibleRange": "^2",
+    "compatibleRange": "^2.8",
     "bundleDependencies": {
       "nodecg-speedcontrol": "^2.4.0"
     },
